@@ -6,7 +6,7 @@
 
 <p align="center"><b>Software &amp; Database Engineering Student</b></p>
 
-<p align="center">Front-End Developer • React.js enthusiast • Always learning</p>
+<p align="center">Frontend Developer in progress • React enthusiast • AI explorer</p>
 
 ## About Me
 

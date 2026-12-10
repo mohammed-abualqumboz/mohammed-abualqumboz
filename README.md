@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1f44,50:1e4d8c,100:38bdf8&height=180&section=header&text=Mohammed%20Wael%20Abu%20AL-Qumboz&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Building%20modern%20interfaces%20with%20React&descAlignY=60&descSize=16" alt="Mohammed Wael Abu AL-Qumboz" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=220&section=header&text=Mohammed%20Wael%20Abu%20AL-Qumboz&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20modern%20interfaces%20with%20React&descAlignY=60&descSize=18" width="100%" />
+</div>
 
 <h1 align="center">Hi, I'm Mohammed Wael Abu AL-Qumboz</h1>
 
@@ -69,8 +69,8 @@ I participated in a practical training program focused on technology, collaborat
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/mohammed-abualqumboz"><img src="https://github-readme-stats.vercel.app/api?username=mohammed-abualqumboz&show_icons=true&hide_border=true&border_radius=12&bg_color=30,0a1f44,38bdf8&title_color=ffffff&text_color=ffffff&icon_color=ffffff" alt="Mohammed's GitHub statistics" /></a>
-  <a href="https://github.com/mohammed-abualqumboz?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed-abualqumboz&layout=compact&hide_border=true&border_radius=12&bg_color=30,0a1f44,38bdf8&title_color=ffffff&text_color=ffffff" alt="Mohammed's top languages" /></a>
+  <a href="https://github.com/mohammed-abualqumboz"><img src="https://github-readme-stats.vercel.app/api?username=mohammed-abualqumboz&show_icons=true&hide_border=true&border_radius=12&bg_color=30,6C63FF,00C9A7&title_color=ffffff&text_color=ffffff&icon_color=ffffff" alt="Mohammed's GitHub statistics" /></a>
+  <a href="https://github.com/mohammed-abualqumboz?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed-abualqumboz&layout=compact&hide_border=true&border_radius=12&bg_color=30,6C63FF,00C9A7&title_color=ffffff&text_color=ffffff" alt="Mohammed's top languages" /></a>
 </p>
 
 ## Let's Connect
